@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalayan Getaways | Shimla & Manali Tours</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 2rem 0;
+        }
+        .package-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .btn {
+            background: #e67e22;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Himalayan Getaways</h1>
+        <nav>
+            Home | Packages | Contact
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Experience the Magic of the Mountains</h2>
+        <p>Exclusive 5 Nights / 6 Days Shimla & Manali Packages</p>
+    </section>
+
+    <div class="container">
+        <h2 style="text-align: center;">Our Popular Packages</h2>
+        
+        <div class="package-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&q=80&w=500" alt="Shimla Mall Road">
+                <div class="card-content">
+                    <h3>Classic Shimla Tour</h3>
+                    <p>Visit Mall Road, Jakhu Temple, and Kufri. Enjoy the colonial charm of the Queen of Hills.</p>
+                    <p><strong>Price: ₹12,999/- per person</strong></p>
+                    <a href="#" class="btn">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1605649440417-064893708681?auto=format&fit=crop&q=80&w=500" alt="Manali Mountains">
+                <div class="card-content">
+                    <h3>Adventure Manali</h3>
+                    <p>Explore Solang Valley, Rohtang Pass, and Hadimba Temple. Perfect for thrill-seekers.</p>
+                    <p><strong>Price: ₹15,499/- per person</strong></p>
+                    <a href="#" class="btn">Book Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1586374007304-4482087520e5?auto=format&fit=crop&q=80&w=500" alt="Snowy Mountains">
+                <div class="card-content">
+                    <h3>The Complete Himachal</h3>
+                    <p>A comprehensive tour covering both Shimla and Manali with luxury stays.</p>
+                    <p><strong>Price: ₹24,999/- per person</strong></p>
+                    <a href="#" class="btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Himalayan Getaways Travel Agency. All Rights Reserved.</p>
+        <p>Contact: +91 98765 43210 | info@himalayangetaways.com</p>
+    </footer>
+
+</body>
+</html>
