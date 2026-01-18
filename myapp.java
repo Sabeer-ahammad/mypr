@@ -4,6 +4,7 @@ public class MyApp{
 		System.out.println("Addition is:(a+b)");
 	        System.out.println("Subraction is:(a-b)");
 	        System.out.println("Product is:(a*b)");
+	        System.out.println("Division is:(a/b)");
 	}
 }
 
